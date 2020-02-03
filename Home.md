@@ -63,6 +63,6 @@ Design a semiautomatic tape dispensing machine which will dispense a desired len
 
 
 ### Functions which need mechanism
-*       Cutting of tape
+*      Cutting of tape
 *  	Sticking of tape
 *  	Dispensing of tape
