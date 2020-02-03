@@ -1,0 +1,68 @@
+# Automatic tape dispenser
+By automating this process, automatic tape dispensers reduce material waste caused by human error. They also reduce the time needed to cut each piece of tape, therefore reducing labour costs and increasing productivity.dispenses small labels and die-cut parts made from paper, polyester, vinyl, acetate, foam, foil, and other materials, and is designed for small work areas
+
+
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRfne6iRD_sfMYB3RD1cCZxX9VeD5Hi45i4mLeM5H4lpHvC99P9)![](https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcQdkI0-mbQkTFl0xyCwOBdFcHFo8mYt5fqS-nxcJ5hKJ-z8kOvJ)
+
+### Need statement
+design a automatic tape dispenser which will be helpful in domestic use in home and also for gift wrapping in shops,in order to save the time owner wish to go for automatic tape dispenser. 
+
+sl no|Questions         |Answer|Objective/function/constraints| 
+-----|------------------|------|------------------------------|
+1|should the machine be automatic or manual?|the machine should be semi automatic|objective|
+2|machine should be portable or fixed?|the machine should be portable|objective|
+3|how much time it must take to dispense one strip of tape|less than 5 seconds|objective|
+4|what are the other features you want?|it must notify after the tape is completed|function|
+5|what is the length of strip you want?|small(5cm),medium(8cm),large(12cm)|objective|
+6|how many rolls and kinds of tape for one time?|one roll,one type of tape at a time|function| 
+7|dimensions of dispenser?|portable,light weight(2.5kg),easy to cary and small|constraint|
+8|what is the budget?|not more than 2500/-|constraint|
+9|what must be the aesthetics of dispenser?|dark aesthetics|constraint|
+10|any other thing you want to incorporate?|blade should be covered safely|objective|
+
+### Basic survey and requirements
+sl no|observation from survey|requirements|
+-----|-----------------------|------------|
+1|weight of machine|it should be easy to carry and portable|
+2|time duration to dispense|less than 5 seconds|
+3|cost|not more than 2500/-|
+4|no of strips to be dispensed|one at a time|
+5|materials to be used|materials used to build must be light in weight|
+
+
+### Identifying client's objective
+
+
+
+sl no|Objectives|
+-----|----------| 
+1|It should take less than 5 second to dispense|
+2|It must able to dispense 3 types of tapes (small, medium, large)|
+3|The small size tape must be up to 5 cm|
+4|Blade should be covered safely|
+### problem definition 1
+design a semiautomatic tape dispenser which is able to dispense the strips of tape within the minimum time,and it should be user friendly 
+### constraints
+
+sl no| Constraints|
+-----|------------|
+1|Portable, light weight, easy to carry and it should be small so that it can fit in bag|
+2|It must not exceed 2500 Rs|
+3|It must have dark aesthetics|
+### problem definition 2
+design a semiautomatic tape dispenser which is able to dispense th strips of tape within the minimum time,and it should be user friendly.machine should not exceed the of 2.5 kg should be able to one strip at a time and should not exceed the budget of 3000/-Rs and it  should work efficiently.
+### functions  
+sl no|functions|
+-----|---------|
+1|The machine should be semiautomatic|
+2|It must notify after the tape is completed|
+3|One roll, one type of tape of tape at a time|
+### problem definition 3
+Design a semiautomatic tape dispensing machine which will dispense a desired length of tape in minimum time. It should be safe and user friendly. It must be portable, light weight, small and easy to carry. It should not be more than 2500 Rs and have a dark themed aesthetics. It must dispense one type at a time using one roll of tape. It must notify when the tape is completed
+
+
+### Functions which need mechanism
+*       Cutting of tape
+*  	Sticking of tape
+*  	Dispensing of tape
