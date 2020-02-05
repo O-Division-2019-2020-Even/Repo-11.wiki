@@ -71,7 +71,7 @@ Design a semiautomatic tape dispensing machine which will dispense a desired len
 # 2. Conceptual Design and Product Architecture 
 
 ## 2.1 Establishing Functions
-                                Table 6 : List of all identified functions
+Table 6 : List of all identified functions
 
 sl no. | Functions|
 -------|----------|
@@ -83,5 +83,7 @@ sl no. | Functions|
 6| On-off mechanism |
 7| Input method for length selection |
 
-![function tree](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/Capture.PNG)
 
+## Function tree
+
+![function tree](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/amm.PNG)
