@@ -83,6 +83,6 @@ sl no. | Functions|
 6| On-off mechanism |
 7| Input method for length selection |
 
-![O_1570](https://user-images.githubusercontent.com/59883638/73840490-43bf3c80-483e-11ea-8d35-c6afd0271f17.jpeg)
+![](![Capture](https://user-images.githubusercontent.com/59922328/73845145-01026200-4848-11ea-80d8-3686977ebd8c.PNG))
 
 
