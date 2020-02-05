@@ -87,6 +87,4 @@ sl no. | Functions|
 ## Function tree
 
 ![function tree](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/amm.PNG)
-![](![20200205_1741002](https://user-images.githubusercontent.com/59946594/73862076-04a3e200-4864-11ea-8686-13679e82adb1.jpg))
-
 
