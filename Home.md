@@ -111,6 +111,7 @@ sl no. | Functions|
                     Conceptual Design 1
 
 
+2.5.2
 
 ![abcde](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/abcde.PNG)
 
@@ -118,10 +119,19 @@ sl no. | Functions|
 
 
 
+2.5.3
 
 ![abcdef](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/3456.PNG)
 
                     Conceptual Design 3
+
+
+
+2.5.4
+
+![abcdef](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/789.PNG)
+
+                    Conceptual Design 4
 
 
 
