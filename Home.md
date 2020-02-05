@@ -88,8 +88,26 @@ sl no. | Functions|
 
 ![function tree](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/amm.PNG)
 
+2.4 Establishing Means-Morphological Chart
+
+|Functions|Mean 1|Mean 2|Mean 3|Mean 4|
+|---|---|---|---|---|
+|Rotating|Automatic Arm|Stepper Motor|DC Motor|Servo Motor|
+|Cutting|Blade|Scissors|Cutter| - |
+|Tape Dispensing|Rotating Disc|Collection Box| - | - |
+|Length Input|Buttons|Keyboard|Display| - |
+|Tape Pulling|Automated Arm|Clamps|DC Motor|-|
+
+
+
+
+
+2.5 Concept Generation
+
+2.5.1
+
 ![abcd](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/12345.PNG)
-                     
+                    
                     Conceptual Design 1
 
 
