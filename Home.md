@@ -63,6 +63,23 @@ Design a semiautomatic tape dispensing machine which will dispense a desired len
 
 
 ### Functions which need mechanism
-*      Cutting of tape
+*       Cutting of tape
 *  	Sticking of tape
 *  	Dispensing of tape
+
+
+# 2. Conceptual Design and Product Architecture 
+
+## 2.1 Establishing Functions
+                                Table 6 : List of all identified functions
+
+sl no. | Functions|
+-------|----------|
+1| Tape Holding |
+2| Tape Cutting |
+3| Tape Pulling |
+4| Dispensing of the tape |
+5| Notify when tape is over |
+6| On-off mechanism |
+7| Input method for length selection |
+
