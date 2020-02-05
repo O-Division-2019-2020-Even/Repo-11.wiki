@@ -83,6 +83,5 @@ sl no. | Functions|
 6| On-off mechanism |
 7| Input method for length selection |
 
-![](![Capture](https://user-images.githubusercontent.com/59922328/73845145-01026200-4848-11ea-80d8-3686977ebd8c.PNG))
-
+![function tree](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/Capture.PNG)
 
