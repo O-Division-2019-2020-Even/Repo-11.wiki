@@ -1,4 +1,4 @@
-# Automatic tape dispenser
+Automatic tape dispenser
 By automating this process, automatic tape dispensers reduce material waste caused by human error. They also reduce the time needed to cut each piece of tape, therefore reducing labour costs and increasing productivity.dispenses small labels and die-cut parts made from paper, polyester, vinyl, acetate, foam, foil, and other materials, and is designed for small work areas
 
 
@@ -82,4 +82,9 @@ sl no. | Functions|
 5| Notify when tape is over |
 6| On-off mechanism |
 7| Input method for length selection |
+
+
+
+
+![](![O_1570](https://user-images.githubusercontent.com/59883638/73840175-9815ec80-483d-11ea-8616-9fe67d5b9c5b.jpeg))
 
