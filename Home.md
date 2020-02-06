@@ -88,6 +88,14 @@ sl no. | Functions|
 
 ![function tree](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/amm.PNG)
 
+
+## 2.3.1 Sub System Identified
+
+1. Storage
+2. Cutting
+3. Dispensing
+4. Indication
+
 2.4 Establishing Means-Morphological Chart
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
@@ -111,19 +119,26 @@ sl no. | Functions|
                     Conceptual Design 1
 
 
+
+
+
+                    
+
+
 2.5.2
 
-![abcde](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/abcde.PNG)
+![abcdef](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/3456.PNG)
 
                     Conceptual Design 2
 
 
-
 2.5.3
 
-![abcdef](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/3456.PNG)
+
+![abcde](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/abcde.PNG)
 
                     Conceptual Design 3
+
 
 
 
@@ -136,8 +151,10 @@ sl no. | Functions|
 
 
 
-2.6 Concept selection
-2.6.1 Weightage to objective
+# 2.6 Concept selection
+
+## 2.6.1 Weightage to objective
+
 Table 7 : Assigned weights to objectives
 		
 |Sl no.|Objective|Weightages|
@@ -187,6 +204,13 @@ Table 7 : Assigned weights to objectives
 |-|	      	   Portable|		 +|It is light weighted and can be transported 	easily.|							
 |-|		   User friendly|		 +| 	 it is efficient and good.|
 
+
+2.6.4 Selected Design
+
+![abcde](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/abcde.PNG)
+
+                        Figure 8:Selected Design
+                        
 
 
 
