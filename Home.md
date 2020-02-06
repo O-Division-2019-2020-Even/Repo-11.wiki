@@ -136,5 +136,59 @@ sl no. | Functions|
 
 
 
+2.6 Concept selection
+2.6.1 Weightage to objective
+Table 7 : Assigned weights to objectives
+		
+|Sl no.|Objective|Weightages|
+|--|--|--|
+|01|Semi automatic|9|
+|02|Safety|8|
+|03|Portable|7|
+|04|User Friendly|6|
+
+2.6.2 Pugh Chart
+ Table 8 : Pugh Chart
+
+   |Objectives	       |   Concept 1          | Concept 2	| Concept 3	   | Concept 4     | 
+|--|--|--|--|--|
+ |Semi  Automatic	|-|		  Datum		|	++|		+|
+|Safety			|-|		  Datum		|	++|		+|
+|Portable	        |++|		  Datum		|	+|		+|
+|User Friendly		|+|		  Datum		|	+|		+|
+|+ Score 		|20|		    0		|	47|		30|
+|- Score		|17|		    0		|	0|		0|
+|Total			|3|		    0		|	47|		30|
+
+
+
+
+
+
+
+
+2.6.3 Justification
+ 
+|Concepts |   Objective|  Score Give| Justification|
+|--|--|--|--|
+|Concept 1|-|-|-|
+|-|Semi Automatic|  - |No such automated components are used as compared to other solutions |							                                                                        
+|-| Safety| - |  Exposure of sharp blade and edges to the hand of user|								                                                                         
+|-| Portable| ++| It is easily portable as it is light-weighted and a good grip for carrying.|                                                                         
+|-| User Friendly| +| It easy to use and carry. |
+|Concept 3 |-|-|-|
+|-|		  Semi Automatic| ++	|  It is automated sufficiently and minimum human power is required  |							  
+|-|		  Safety|	  ++|	 It is very safe as all the parts and blades are covered and are not exposed	|							 
+|-|		  Portable| + |		 It is easy to carry and place.|
+|-|		  User Friendly |	 + | It has facilities to interact with user for selection of length of tape	|								 
+|Concept 4|-|-|-| 
+|-|		  Semi Automatic| 	 +|		 It is automated and requires less human effort|
+|-|		  Safety |	 +	|	It is safe to use and casing covers all the rotating parts|							
+|-|	      	   Portable|		 +|It is light weighted and can be transported 	easily.|							
+|-|		   User friendly|		 +| 	 it is efficient and good.|
+
+
+
+
 
 
