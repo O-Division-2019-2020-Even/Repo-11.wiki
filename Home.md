@@ -222,6 +222,34 @@ Table 7 : Assigned weights to objectives
 ![](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/capture%202.PNG)
 
 
+## Circuit Diagram
+
+![CIRCUIT ATD 4](https://user-images.githubusercontent.com/59883638/79596968-0fe67a00-80ff-11ea-9be5-8be86aacf301.PNG)
+
+
+## Bill Of Materials
+
+
+|SL No.|	       Part Name|	        Material|       Specification|	  Qn|	     Fabrication|
+|---|---|---|---|---|---|
+|1|	           Curved Disk|	      Foam Sheet|      12 mm , 30cm*30cm|	   1|	  Champer, Filleting|
+|2|	              DC Motor|	              NA|      12V , 100/120 RPM|	   1|	           NA|
+|3|           Micro Controller|	   Arduino Mega |               AT2560  |       1   |       NA|
+|4|                Relay|	  2 Channel Relay Module|	 12 V|	2|	NA|
+|5| IR Sensor Module|	NA| NA|		3|	NA|
+|6|	Holding of the tape/casing|	Acrylic sheet|	Tough, high tension|	4mm(thick)|	Cutting and bending|
+|7|	Housing/storage|	Acrylic sheet/foam sheet|	_|	6mm(thick)|	cutting|
+|8|	Base of arm|	Acrylic sheet|	Tough(20*1.2*4)|	1| |	
+|9|	Circular wheel|	Acrylic sheet|	Tough(dia-9cm)|	1|	|
+|10|	spring|	metal|	Medium hard|	2|	|
+|11|	DC motor|		|60rpm|	2|	|
+12|	Power adapter|	|	|	1|	|
+13|	blade|	metal|	sharp|	1|	|
+14|	Arm|	Acrylic sheet|	tough|	1|	|	
+15|	Nylon stick|		|tough|	1 8mm| |	
+					
+
+
 
 
 
