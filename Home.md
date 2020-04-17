@@ -217,6 +217,8 @@ Table 7 : Assigned weights to objectives
 
 ![](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/Capture4.PNG)
 
+![](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/Capture.PNG)
+
 
 
 
