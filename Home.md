@@ -249,9 +249,24 @@ Table 7 : Assigned weights to objectives
 15|	Nylon stick|		|tough|	1 8mm| |	
 					
 
+## Motor Sizing
 
+# Motor 1
+ 
+Motor 1 is used for dispensing.
 
+T = (mgD)/2
 
+m=0.5 KG
+g=9.8
+D=8 cm
+
+T = mD/2 (applicable in our case)
+T = 2 kg-cm
+
+Rated RPM at 12V is 60RPM.
+
+Motor 1 is 60RPM
 
 
 
