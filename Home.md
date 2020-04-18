@@ -276,12 +276,15 @@ Motor 1 is 60RPM
 ## Function Specifications 
 
 1. Cutting of the tape.
-Motor 
+
+Motor  60 RPM
 Blade
 
 2. Dispensing of the tape.
+
 Disk
-Motor
+Motor 60 RPM
 
 3. Movement of tape to dispensing tape.
+
 RObotic Arm
