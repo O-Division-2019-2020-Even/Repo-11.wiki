@@ -269,5 +269,8 @@ Rated RPM at 12V is 60RPM.
 Motor 1 is 60RPM
 
 
+![](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/flow.PNG)
+
+
 
 
