@@ -322,3 +322,103 @@ Motor 60 RPM
 3. Movement of tape to dispensing tape.
 
 RObotic Arm
+
+
+# Integrated Code Program
+
+
+void setup() {
+  Serial.begin(9600);
+  int i,j;
+  
+  for(i=1;i<7;i++)
+  {
+    pinMode(i,OUTPUT);
+    }
+/* 3 motors = 6 pins */
+
+  for(j=7;j<10;j++)
+  {
+    pinMode(j,INPUT);
+    }
+/* 3 IR sensors = 3 Inputs */
+}
+
+void loop() {
+
+  int IR_state1=digitalRead(7);
+  int IR_state2=digitalRead(8);
+  int IR_state3=digitalRead(9);
+
+  if(IR_state1==1)
+  {
+  digitalWrite(1,HIGH);
+  digitalWrite(2,LOW);
+  delay(900);
+  digitalWrite(1,LOW);
+  digitalWrite(2,HIGH);
+  delay(300);
+
+/* Motor 1 is for Arm Movement */
+
+  digitalWrite(3,HIGH);
+  digitalWrite(4,LOW);
+  delay(150);
+  digitalWrite(3,HIGH);
+  digitalWrite(4,LOW);
+  delay(150);
+
+/* Motor 2 is for Blade Movement */
+
+  digitalWrite(5,HIGH);
+  digitalWrite(6,LOW);
+  delay(500);
+
+/* Motor 3 is for Dispensing Unit */  
+  }
+
+
+  if(IR_state2==1)
+  {
+  digitalWrite(1,HIGH);
+  digitalWrite(2,LOW);
+  delay(900);
+  digitalWrite(1,LOW);
+  digitalWrite(2,HIGH);
+  delay(450);
+
+
+  digitalWrite(3,HIGH);
+  digitalWrite(4,LOW);
+  delay(150);
+  digitalWrite(3,HIGH);
+  digitalWrite(4,LOW);
+  delay(150);
+
+  digitalWrite(5,HIGH);
+  digitalWrite(6,LOW);
+  delay(500);
+  }
+
+  if(IR_state3==1)
+  {
+  digitalWrite(1,HIGH);
+  digitalWrite(2,LOW);
+  delay(900);
+  digitalWrite(1,LOW);
+  digitalWrite(2,HIGH);
+  delay(600);
+
+
+  digitalWrite(3,HIGH);
+  digitalWrite(4,LOW);
+  delay(150);
+  digitalWrite(3,HIGH);
+  digitalWrite(4,LOW);
+  delay(150);
+
+  digitalWrite(5,HIGH);
+  digitalWrite(6,LOW);
+  delay(500);
+  }
+}
