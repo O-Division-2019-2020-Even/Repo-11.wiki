@@ -227,6 +227,11 @@ Table 7 : Assigned weights to objectives
 ![CIRCUIT ATD 4](https://user-images.githubusercontent.com/59883638/79596968-0fe67a00-80ff-11ea-9be5-8be86aacf301.PNG)
 
 
+## Flow Chart
+
+![](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/flow.PNG)
+
+
 ## Bill Of Materials
 
 
@@ -251,7 +256,7 @@ Table 7 : Assigned weights to objectives
 
 ## Motor Sizing
 
-# Motor 1
+### Motor 1
  
 Motor 1 is used for dispensing.
 
@@ -268,8 +273,37 @@ Rated RPM at 12V is 60RPM.
 
 Motor 1 is 60RPM
 
+### Motor 2
+ 
+Motor 2 is used for Arm Movement
 
-![](https://github.com/O-Division-2019-2020-Even/Repo-11/blob/master/flow.PNG)
+m=0.5 KG
+g=9.8
+d=7cm
+
+T = mD/2 (applicable in our case)
+T = 1.75 kg-cm
+
+Rated RPM at 12V is 60RPM.
+
+Motor 2 is 60RPM.
+
+### Motor 3
+
+Motor 3 is used for Blade Movement.
+ 
+m=100 grams
+g=9.8
+d=6cm
+
+T = mD/2 (applicable in our case)
+T = 0.3 kg-cm
+
+Rated RPM at 12V is 300RPM.
+
+Motor 3 is 300RPM
+
+
 
 
 
